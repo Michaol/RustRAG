@@ -4,7 +4,7 @@ version = "3.1.0"
 edition = "2024"
 rust-version = "1.85"
 description = "High-performance local RAG MCP Server — indexes documents and code, serves context to AI assistants"
-license = "MIT OR Apache-2.0"
+license-file = "LICENSE"
 repository = "https://github.com/Michaol/RustRAG"
 
 [dependencies]
